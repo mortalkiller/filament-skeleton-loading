@@ -22,4 +22,4 @@ jobs:
     uses: mortalkiller/filament-package-template/.github/workflows/reusable-browser-tests.yml@71989a3b25939d988a647e7fa19f26b58fdf4d3f
     with:
       filament-matrix-json: >-
-        {"include":[{"filament":"4.15.2"},{"filament":"^5.10.2"}]}
+        {"include":[{"filament":"^4.15.2"},{"filament":"^5.10.2"}]}

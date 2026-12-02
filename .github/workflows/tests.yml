@@ -21,12 +21,13 @@ jobs:
   tests:
     uses: mortalkiller/filament-package-template/.github/workflows/reusable-tests.yml@03e45bebb4be1b76b6fa25c77a9e6f8a2c86c84f
     with:
+      # Resolve the lowest installable dependencies without bypassing Composer security advisories.
       matrix-json: >-
         {"include":[
-          {"php":"8.3","laravel":"12.*","testbench":"^10.0","filament_package":"filament/filament","filament":"4.15.2","dependencies":"lowest","expected_filament":"4.15.2"},
+          {"php":"8.3","laravel":"12.*","testbench":"^10.0","filament_package":"filament/filament","filament":"^4.15.2","dependencies":"lowest"},
           {"php":"8.4","laravel":"13.*","testbench":"^11.0","filament_package":"filament/filament","filament":"^4.15.2","dependencies":"latest"},
           {"php":"8.5","laravel":"13.*","testbench":"^11.0","filament_package":"filament/filament","filament":"^4.15.2","dependencies":"latest"},
-          {"php":"8.3","laravel":"12.*","testbench":"^10.0","filament_package":"filament/filament","filament":"5.10.2","dependencies":"lowest","expected_filament":"5.10.2"},
+          {"php":"8.3","laravel":"12.*","testbench":"^10.0","filament_package":"filament/filament","filament":"^5.10.2","dependencies":"lowest"},
           {"php":"8.4","laravel":"13.*","testbench":"^11.0","filament_package":"filament/filament","filament":"^5.10.2","dependencies":"latest"},
           {"php":"8.5","laravel":"13.*","testbench":"^11.0","filament_package":"filament/filament","filament":"^5.10.2","dependencies":"latest"}
         ]}
