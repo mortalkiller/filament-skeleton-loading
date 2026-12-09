@@ -15,6 +15,6 @@ concurrency:
 
 jobs:
   standard:
-    uses: mortalkiller/filament-package-template/.github/workflows/reusable-standard-check.yml@71989a3b25939d988a647e7fa19f26b58fdf4d3f
+    uses: mortalkiller/filament-package-template/.github/workflows/reusable-standard-check.yml@92258e4e75cfab775c4d8f1453d68093be029303
     with:
       standard-ref: 50aa14ee7a84caf7a0065a5937d5fd98c5298600
