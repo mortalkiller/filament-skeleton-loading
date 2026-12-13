@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   tests:
-    uses: mortalkiller/filament-package-template/.github/workflows/reusable-tests.yml@92258e4e75cfab775c4d8f1453d68093be029303
+    uses: mortalkiller/filament-package-template/.github/workflows/reusable-tests.yml@fcaebe5cc0d14b6ae9e64e0a90137e8e1852c2ba
     with:
       # Resolve the lowest installable dependencies without bypassing Composer security advisories.
       matrix-json: >-
