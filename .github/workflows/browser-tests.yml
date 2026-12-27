@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   browser:
-    uses: mortalkiller/filament-package-template/.github/workflows/reusable-browser-tests.yml@92258e4e75cfab775c4d8f1453d68093be029303
+    uses: mortalkiller/filament-package-template/.github/workflows/reusable-browser-tests.yml@0d7153cabe2153054c0fa0da52a1b9b41d8bb558
     with:
       filament-matrix-json: >-
         {"include":[{"filament":"^4.15.2"},{"filament":"^5.10.2"}]}
